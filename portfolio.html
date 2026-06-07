@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Our Team Portfolio – Xyron Tech</title>
+<link rel="icon" type="image/png" href="logo.webp" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="portfolio.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Xyron <span>Tech</span></a>
+      <a href="index.html#team" class="nav-back">← Back to Home</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="portfolio-hero">
+  <div class="container">
+    <div class="tag">Our Team</div>
+    <h1>Meet the People Behind <span class="grad-text">Xyron Tech</span></h1>
+    <p>Click on a team member to explore their work, skills, and portfolio.</p>
+  </div>
+</div>
+
+<!-- TEAM SELECTOR -->
+<div class="container">
+  <div class="team-selector" id="teamSelector">
+    <!-- Rendered by JS -->
+  </div>
+
+  <!-- PORTFOLIO DETAIL -->
+  <div class="portfolio-detail" id="portfolioDetail">
+    <!-- Rendered by JS -->
+  </div>
+
+  <!-- BACK BTN -->
+  <div class="back-strip">
+    <a href="index.html" class="btn btn-outline">← Back to Xyron Tech</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <p>© 2025 Xyron Tech. All rights reserved. Built with ❤️ by <a href="index.html">Xyron Tech</a></p>
+  </div>
+</footer>
+
+<script>
+const TEAM_DATA = [
+  {
+    id: 'niranjan',
+    emoji: '🎯',
+    name: 'Niranjan M',
+    role: 'Frontend Developer',
+    bio: 'Niranjan founded Xyron Tech with a mission to build clean, modern, and responsive websites for growing businesses. He leads the frontend development, ensuring every site is fast, beautiful, and user-friendly.',
+    skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Responsive Design', 'UI/UX', 'SEO'],
+    portfolioLink: 'https://niranjanmurugesan10-droid.github.io/NIRANJAN-potfolio/',
+    works: [
+      {
+        title: 'Xyron Tech Website',
+        desc: 'Designed and built the full Xyron Tech company website with voice assistant, animations, and responsive layout.',
+        emoji: '🌐',
+        tag: 'Company Site',
+        link: 'index.html'
+      },
+      {
+        title: 'FitPulse Gym & Fitness',
+        desc: 'A high-energy gym website with class schedules, trainer profiles, and membership info.',
+        emoji: '💪',
+        tag: 'Fitness',
+        link: 'https://xyrontech5.github.io/NT_lifestyle/'
+      },
+      {
+        title: 'More Projects Coming',
+        desc: 'Stay tuned for more exciting projects from Niranjan.',
+        emoji: '🚀',
+        tag: 'Coming Soon',
+        link: null
+      }
+    ]
+  },
+  {
+    id: 'gowtham',
+    emoji: '🎨',
+    name: 'Gowtham',
+    role: 'UI/UX Designer',
+    bio: 'Gowtham is the creative force behind every design at Xyron Tech. He crafts premium UI layouts with AI-integrated design principles, ensuring every interface is visually stunning and intuitive to use.',
+    skills: ['Figma', 'Adobe XD', 'UI Design', 'UX Research', 'Prototyping', 'Branding', 'AI Design Tools'],
+    portfolioLink: 'https://xyrontech5.github.io/Gowtham-portfolio/',
+    works: [
+      {
+        title: 'Portfolio Coming Soon',
+        desc: "Gowtham's design portfolio will be live soon. Watch this space!",
+        emoji: '🎨',
+        tag: 'Coming Soon',
+        link: null
+      }
+    ]
+  },
+  {
+    id: 'mahesh',
+    emoji: '🔬',
+    name: 'Mahesh Kumar',
+    role: 'Tester',
+    bio: 'Mahesh ensures every website we deliver is production-ready and bug-free. He performs thorough quality assurance — from functional testing to cross-device and cross-browser compatibility checks.',
+    skills: ['Manual Testing', 'Cross-browser QA', 'Bug Reporting', 'Performance Testing', 'Mobile Testing', 'Regression Testing'],
+    portfolioLink: 'https://xyrontech5.github.io/Maheshkumar-portfolio/',
+    works: [
+      {
+        title: 'QA Portfolio Coming Soon',
+        desc: "Mahesh's testing case studies and QA reports will be published soon.",
+        emoji: '🔬',
+        tag: 'Coming Soon',
+        link: null
+      }
+    ]
+  },
+  {
+    id: 'harisudhan',
+    emoji: '⚙️',
+    name: 'Harisudhan',
+    role: 'Backend Developer',
+    bio: 'Harisudhan builds the engine that powers our websites. He develops secure, scalable backend systems and robust APIs, ensuring every site works flawlessly behind the scenes.',
+    skills: ['Node.js', 'Express.js', 'MongoDB', 'REST APIs', 'Authentication', 'Database Design', 'Server Deployment'],
+    portfolioLink: 'https://harisudhan-hs.github.io/Hari-portfolio_nttech/',
+    works: [
+      {
+        title: 'Backend Portfolio Coming Soon',
+        desc: "Harisudhan's backend projects and API showcases will be live soon.",
+        emoji: '⚙️',
+        tag: 'Coming Soon',
+        link: null
+      }
+    ]
+  },
+  {
+    id: 'dhanush',
+    emoji: '🖥️',
+    name: 'Dhanush',
+    role: 'Frontend Developer',
+    bio: 'Dhanush brings designs to life with pixel-perfect frontend code. He specializes in building smooth, interactive user interfaces that work seamlessly across all devices and screen sizes.',
+    skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Animations', 'Bootstrap', 'Tailwind CSS'],
+    portfolioLink: '#',
+    works: [
+      {
+        title: 'ShopEase E-Commerce',
+        desc: 'A full-featured e-commerce website with product listings, cart system, and responsive design.',
+        emoji: '🛒',
+        tag: 'E-Commerce',
+        link: 'https://dhanushtech80.github.io/nt-fashions/'
+      },
+      {
+        title: 'More Projects Coming',
+        desc: 'More frontend projects from Dhanush will be showcased here soon.',
+        emoji: '🖥️',
+        tag: 'Coming Soon',
+        link: null
+      }
+    ]
+  }
+];
+
+let activeId = null;
+
+function renderTeamSelector() {
+  const el = document.getElementById('teamSelector');
+  el.innerHTML = TEAM_DATA.map(m => `
+    <div class="team-thumb ${activeId === m.id ? 'active' : ''}" onclick="showMember('${m.id}')">
+      <div class="thumb-emoji">${m.emoji}</div>
+      <div class="thumb-name">${m.name}</div>
+      <div class="thumb-role">${m.role.split(' / ')[0]}</div>
+      <div class="thumb-arrow">↓</div>
+    </div>
+  `).join('');
+}
+
+function showMember(id) {
+  if (activeId === id) {
+    activeId = null;
+    renderTeamSelector();
+    const detail = document.getElementById('portfolioDetail');
+    detail.classList.remove('show');
+    return;
+  }
+
+  activeId = id;
+  renderTeamSelector();
+
+  const member = TEAM_DATA.find(m => m.id === id);
+  if (!member) return;
+
+  const detail = document.getElementById('portfolioDetail');
+  detail.classList.remove('show');
+
+  setTimeout(() => {
+    const worksHTML = member.works.map(w => `
+      <div class="work-card">
+        <div class="work-thumb">
+          <span style="font-size:3.2rem;">${w.emoji}</span>
+        </div>
+        <div class="work-body">
+          <div class="work-title">${w.title}</div>
+          <div class="work-desc">${w.desc}</div>
+        </div>
+        <div class="work-footer">
+          ${w.link
+            ? `<a href="${w.link}" target="_blank" class="work-link">View Project →</a>`
+            : `<span class="work-link coming-soon">Coming Soon</span>`
+          }
+          <span class="work-tag">${w.tag}</span>
+        </div>
+      </div>
+    `).join('');
+
+    detail.innerHTML = `
+      <div class="detail-header">
+        <div class="detail-avatar">${member.emoji}</div>
+        <div>
+          <div class="detail-name">${member.name}</div>
+          <div class="detail-role">${member.role}</div>
+          <div class="detail-bio">${member.bio}</div>
+          <div class="detail-skills-row">
+            ${member.skills.map(s => `<span class="detail-skill-tag">${s}</span>`).join('')}
+          </div>
+          ${member.portfolioLink && member.portfolioLink !== '#'
+            ? `<a href="${member.portfolioLink}" target="_blank" class="detail-link-btn">View Full Portfolio ↗</a>`
+            : `<span class="detail-link-btn disabled">Portfolio Link Coming Soon</span>`
+          }
+        </div>
+      </div>
+      <div class="work-section-title">Works & Projects</div>
+      <div class="work-grid">${worksHTML}</div>
+    `;
+
+    detail.classList.add('show');
+
+    setTimeout(() => {
+      detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 100);
+  }, 50);
+}
+
+renderTeamSelector();
+</script>
+</body>
+</html>
